@@ -436,6 +436,12 @@ section {
 section.padding {
   padding: 70px 0;
 }
+section.padding-top {
+  padding-top: 70px;
+}
+section.padding-bottom {
+  padding-bottom: 70px;
+}
 .flex {
   display: flex;
 }
@@ -666,6 +672,99 @@ header .form-container .thankyou {
   justify-content: center;
 }
 /*--------------------- Project Section end ------------------------------------------*/
+
+/*--------------------- Freelance Section start ------------------------------------------*/
+#Freelance .section-heading {
+  margin-top: 60px;
+}
+.freelance-section {
+  overflow: hidden;
+}
+.freelance-intro {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  color: rgba(234, 234, 234, 0.8);
+  font-size: 18px;
+}
+.freelance-highlight {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+.freelance-metric {
+  background-color: rgba(245, 101, 57, 0.12);
+  border: 1px solid rgba(245, 101, 57, 0.3);
+  border-radius: 16px;
+  padding: 18px 20px;
+  min-width: 220px;
+  text-align: center;
+}
+.freelance-metric-number {
+  display: block;
+  color: rgb(245, 101, 57);
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.freelance-metric-label {
+  color: rgba(234, 234, 234, 0.85);
+  font-size: 14px;
+}
+.freelance-card-wrapper {
+  display: flex;
+  gap: 30px;
+}
+.freelance-card {
+  flex: 1 1 50%;
+  background: linear-gradient(180deg, rgba(245, 101, 57, 0.18) 0%, rgba(245, 101, 57, 0.08) 100%);
+  border: 1px solid rgba(245, 101, 57, 0.25);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: rgba(0, 0, 0, 0.22) 0px 24px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.freelance-card-top .project-name {
+  margin-bottom: 18px;
+}
+.freelance-tag {
+  display: inline-block;
+  background-color: rgb(245, 101, 57);
+  color: rgb(33, 33, 33);
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+.freelance-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+.freelance-points span {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 14px;
+  color: rgba(234, 234, 234, 0.9);
+}
+.freelance-button-wrapper {
+  justify-content: flex-start;
+  width: auto;
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+.freelance-button-wrapper .project-button {
+  flex: 0 0 auto;
+  min-width: 190px;
+}
+/*--------------------- Freelance Section end ------------------------------------------*/
 
 /*--------------------- Skills Section start ------------------------------------------*/
 .skill-box {

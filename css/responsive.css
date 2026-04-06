@@ -320,6 +320,40 @@
   }
   /*---------------------- Project Section end ---------------------------------------*/
 
+  /*---------------------- Freelance Section start ---------------------------------------*/
+  #Freelance .section-heading {
+    margin-top: 0px;
+  }
+  .freelance-intro {
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+  .freelance-highlight {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+  .freelance-metric {
+    min-width: 100%;
+  }
+  .freelance-card-wrapper {
+    flex-direction: column;
+  }
+  .freelance-card {
+    padding: 22px 18px;
+  }
+  .freelance-card .project-name {
+    font-size: 26px;
+  }
+  .freelance-button-wrapper {
+    width: 100%;
+  }
+  .freelance-button-wrapper .project-button {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+  /*---------------------- Freelance Section end ---------------------------------------*/
+
   /*---------------------- Experience Section start ---------------------------------------*/
   .experience-body {
     flex-direction: column-reverse;
